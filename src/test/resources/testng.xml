@@ -1,0 +1,22 @@
+<suite name="SauceDemo_Suite" verbose="1">
+<test name="Login Tests">
+<classes>
+ <class name="tests.LoginTest"/>
+</classes>
+</test>
+<test name="Product Tests">
+<classes>
+ <class name="tests.ProductTest"/>
+</classes>
+</test>
+<test name="Cart Tests">
+<classes>
+ <class name="tests.CartTest"/>
+</classes>
+</test>
+<test name="CheckOut Tests">
+<classes>
+ <class name="tests.CheckOutTest"/>
+</classes>
+</test>
+</suite>

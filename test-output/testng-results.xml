@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[No of rows in loginData Sheet: 4]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Username: standard_user]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Username: locked_out_user]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Username: invalid_user]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Username: performance_glitch_user]]>
+    </line>
+    <line>
+      <![CDATA[No of rows in ProductData sheet: 4]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Sort: Name (A to Z) | First Product: Sauce Labs Backpack]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Sort: Name (Z to A) | First Product: Test.allTheThings() T-Shirt (Red)]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Sort: Price (low to high) | First Product: Sauce Labs Onesie]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Sort: Price (high to low) | First Product: Sauce Labs Fleece Jacket]]>
+    </line>
+    <line>
+      <![CDATA[No of rows in CartData sheet: 7]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-backpack | Action: add]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-bike-light | Action: add]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-bolt-t-shirt | Action: add]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-fleece-jacket | Action: add]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-onesie | Action: add]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-backpack | Action: remove]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Product: sauce-labs-bike-light | Action: remove]]>
+    </line>
+    <line>
+      <![CDATA[No of rows in CheckoutData sheet: 2]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Checkout for: John Doe]]>
+    </line>
+    <line>
+      <![CDATA[PASS - Checkout for: Jane Smith]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-04-06T11:33:33 IST" name="SauceDemo_Suite" finished-at="2026-04-06T11:36:11 IST" duration-ms="157838">
+    <groups>
+    </groups>
+    <test started-at="2026-04-06T11:33:33 IST" name="Login Tests" finished-at="2026-04-06T11:35:32 IST" duration-ms="119560">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:33:33 IST" name="setUp" finished-at="2026-04-06T11:33:41 IST" duration-ms="8456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Login_Test()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:33:41 IST" name="Login_Test" finished-at="2026-04-06T11:35:31 IST" duration-ms="109972" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in loginData Sheet: 4]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Username: standard_user]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Username: locked_out_user]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Username: invalid_user]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Username: performance_glitch_user]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Login_Test -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:35:31 IST" name="tearDown" finished-at="2026-04-06T11:35:32 IST" duration-ms="1088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Login Tests -->
+    <test started-at="2026-04-06T11:35:33 IST" name="Product Tests" finished-at="2026-04-06T11:35:48 IST" duration-ms="15640">
+      <class name="tests.ProductTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:35:33 IST" name="setUp" finished-at="2026-04-06T11:35:41 IST" duration-ms="8326" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Product_Sort_Test()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:35:41 IST" name="Product_Sort_Test" finished-at="2026-04-06T11:35:47 IST" duration-ms="6215" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in ProductData sheet: 4]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Sort: Name (A to Z) | First Product: Sauce Labs Backpack]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Sort: Name (Z to A) | First Product: Test.allTheThings() T-Shirt (Red)]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Sort: Price (low to high) | First Product: Sauce Labs Onesie]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Sort: Price (high to low) | First Product: Sauce Labs Fleece Jacket]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Product_Sort_Test -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:35:47 IST" name="tearDown" finished-at="2026-04-06T11:35:48 IST" duration-ms="1090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ProductTest -->
+    </test> <!-- Product Tests -->
+    <test started-at="2026-04-06T11:35:48 IST" name="Cart Tests" finished-at="2026-04-06T11:35:58 IST" duration-ms="9328">
+      <class name="tests.CartTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:35:48 IST" name="setUp" finished-at="2026-04-06T11:35:54 IST" duration-ms="5862" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Cart_Test()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:35:54 IST" name="Cart_Test" finished-at="2026-04-06T11:35:56 IST" duration-ms="2078" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in CartData sheet: 7]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-backpack | Action: add]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-bike-light | Action: add]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-bolt-t-shirt | Action: add]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-fleece-jacket | Action: add]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-onesie | Action: add]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-backpack | Action: remove]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Product: sauce-labs-bike-light | Action: remove]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- Cart_Test -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:35:56 IST" name="tearDown" finished-at="2026-04-06T11:35:58 IST" duration-ms="1383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CartTest -->
+    </test> <!-- Cart Tests -->
+    <test started-at="2026-04-06T11:35:58 IST" name="CheckOut Tests" finished-at="2026-04-06T11:36:11 IST" duration-ms="13247">
+      <class name="tests.CheckOutTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:35:58 IST" name="setUp" finished-at="2026-04-06T11:36:06 IST" duration-ms="8535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CheckOut_Test()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:36:06 IST" name="CheckOut_Test" finished-at="2026-04-06T11:36:09 IST" duration-ms="3430" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[No of rows in CheckoutData sheet: 2]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Checkout for: John Doe]]>
+            </line>
+            <line>
+              <![CDATA[PASS - Checkout for: Jane Smith]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- CheckOut_Test -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:36:09 IST" name="tearDown" finished-at="2026-04-06T11:36:11 IST" duration-ms="1279" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CheckOutTest -->
+    </test> <!-- CheckOut Tests -->
+  </suite> <!-- SauceDemo_Suite -->
+</testng-results>
