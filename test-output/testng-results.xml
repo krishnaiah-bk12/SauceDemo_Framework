@@ -65,16 +65,16 @@
       <![CDATA[PASS - Checkout for: Jane Smith]]>
     </line>
   </reporter-output>
-  <suite started-at="2026-04-06T11:33:33 IST" name="SauceDemo_Suite" finished-at="2026-04-06T11:36:11 IST" duration-ms="157838">
+  <suite started-at="2026-04-06T11:55:23 IST" name="SauceDemo_Suite" finished-at="2026-04-06T11:57:59 IST" duration-ms="156169">
     <groups>
     </groups>
-    <test started-at="2026-04-06T11:33:33 IST" name="Login Tests" finished-at="2026-04-06T11:35:32 IST" duration-ms="119560">
+    <test started-at="2026-04-06T11:55:23 IST" name="Login Tests" finished-at="2026-04-06T11:57:23 IST" duration-ms="119542">
       <class name="tests.LoginTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:33:33 IST" name="setUp" finished-at="2026-04-06T11:33:41 IST" duration-ms="8456" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:55:23 IST" name="setUp" finished-at="2026-04-06T11:55:31 IST" duration-ms="8029" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="Login_Test()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:33:41 IST" name="Login_Test" finished-at="2026-04-06T11:35:31 IST" duration-ms="109972" status="PASS">
+        <test-method signature="Login_Test()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:55:31 IST" name="Login_Test" finished-at="2026-04-06T11:57:21 IST" duration-ms="110263" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[No of rows in loginData Sheet: 4]]>
@@ -93,19 +93,19 @@
             </line>
           </reporter-output>
         </test-method> <!-- Login_Test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:35:31 IST" name="tearDown" finished-at="2026-04-06T11:35:32 IST" duration-ms="1088" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.LoginTest@a1153bc]" started-at="2026-04-06T11:57:21 IST" name="tearDown" finished-at="2026-04-06T11:57:23 IST" duration-ms="1166" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.LoginTest -->
     </test> <!-- Login Tests -->
-    <test started-at="2026-04-06T11:35:33 IST" name="Product Tests" finished-at="2026-04-06T11:35:48 IST" duration-ms="15640">
+    <test started-at="2026-04-06T11:57:23 IST" name="Product Tests" finished-at="2026-04-06T11:57:38 IST" duration-ms="14888">
       <class name="tests.ProductTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:35:33 IST" name="setUp" finished-at="2026-04-06T11:35:41 IST" duration-ms="8326" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:57:23 IST" name="setUp" finished-at="2026-04-06T11:57:31 IST" duration-ms="8053" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="Product_Sort_Test()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:35:41 IST" name="Product_Sort_Test" finished-at="2026-04-06T11:35:47 IST" duration-ms="6215" status="PASS">
+        <test-method signature="Product_Sort_Test()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:57:31 IST" name="Product_Sort_Test" finished-at="2026-04-06T11:57:37 IST" duration-ms="5890" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[No of rows in ProductData sheet: 4]]>
@@ -124,19 +124,19 @@
             </line>
           </reporter-output>
         </test-method> <!-- Product_Sort_Test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:35:47 IST" name="tearDown" finished-at="2026-04-06T11:35:48 IST" duration-ms="1090" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProductTest@55fe41ea]" started-at="2026-04-06T11:57:37 IST" name="tearDown" finished-at="2026-04-06T11:57:38 IST" duration-ms="935" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.ProductTest -->
     </test> <!-- Product Tests -->
-    <test started-at="2026-04-06T11:35:48 IST" name="Cart Tests" finished-at="2026-04-06T11:35:58 IST" duration-ms="9328">
+    <test started-at="2026-04-06T11:57:38 IST" name="Cart Tests" finished-at="2026-04-06T11:57:50 IST" duration-ms="12050">
       <class name="tests.CartTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:35:48 IST" name="setUp" finished-at="2026-04-06T11:35:54 IST" duration-ms="5862" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:57:38 IST" name="setUp" finished-at="2026-04-06T11:57:44 IST" duration-ms="6310" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="Cart_Test()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:35:54 IST" name="Cart_Test" finished-at="2026-04-06T11:35:56 IST" duration-ms="2078" status="PASS">
+        <test-method signature="Cart_Test()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:57:44 IST" name="Cart_Test" finished-at="2026-04-06T11:57:46 IST" duration-ms="1995" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[No of rows in CartData sheet: 7]]>
@@ -164,19 +164,19 @@
             </line>
           </reporter-output>
         </test-method> <!-- Cart_Test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:35:56 IST" name="tearDown" finished-at="2026-04-06T11:35:58 IST" duration-ms="1383" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CartTest@7a8c8dcf]" started-at="2026-04-06T11:57:46 IST" name="tearDown" finished-at="2026-04-06T11:57:50 IST" duration-ms="3741" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- tests.CartTest -->
     </test> <!-- Cart Tests -->
-    <test started-at="2026-04-06T11:35:58 IST" name="CheckOut Tests" finished-at="2026-04-06T11:36:11 IST" duration-ms="13247">
+    <test started-at="2026-04-06T11:57:50 IST" name="CheckOut Tests" finished-at="2026-04-06T11:57:59 IST" duration-ms="9653">
       <class name="tests.CheckOutTest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:35:58 IST" name="setUp" finished-at="2026-04-06T11:36:06 IST" duration-ms="8535" status="PASS">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:57:50 IST" name="setUp" finished-at="2026-04-06T11:57:55 IST" duration-ms="5166" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="CheckOut_Test()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:36:06 IST" name="CheckOut_Test" finished-at="2026-04-06T11:36:09 IST" duration-ms="3430" status="PASS">
+        <test-method signature="CheckOut_Test()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:57:55 IST" name="CheckOut_Test" finished-at="2026-04-06T11:57:58 IST" duration-ms="3306" status="PASS">
           <reporter-output>
             <line>
               <![CDATA[No of rows in CheckoutData sheet: 2]]>
@@ -189,7 +189,7 @@
             </line>
           </reporter-output>
         </test-method> <!-- CheckOut_Test -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:36:09 IST" name="tearDown" finished-at="2026-04-06T11:36:11 IST" duration-ms="1279" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CheckOutTest@752325ad]" started-at="2026-04-06T11:57:58 IST" name="tearDown" finished-at="2026-04-06T11:57:59 IST" duration-ms="1175" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
